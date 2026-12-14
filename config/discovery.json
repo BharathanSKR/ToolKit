@@ -1,0 +1,29 @@
+{
+  "refresh_interval_days": 90,
+  "max_results_per_search": 8,
+  "max_candidates_per_search": 5,
+  "pages_per_vendor": 4,
+  "max_chars_per_page": 12000,
+  "queries": [
+    { "category": "missed_calls", "business_type": "home_services", "q": "AI phone answering service that books jobs for HVAC and plumbing companies" },
+    { "category": "missed_calls", "business_type": "restaurant_cafe", "q": "AI phone answering for restaurants takes orders and reservations" },
+    { "category": "missed_calls", "business_type": "salon_barber", "q": "AI receptionist that answers calls and books appointments for salons and barbershops" },
+    { "category": "scheduling_booking", "business_type": "salon_barber", "q": "AI appointment booking app for small salons and barbers" },
+    { "category": "scheduling_booking", "business_type": "home_services", "q": "AI scheduling and dispatch software for small home service businesses" },
+    { "category": "reviews_reputation", "business_type": "all", "q": "AI tool that asks customers for Google reviews and writes review replies for small businesses" },
+    { "category": "social_media", "business_type": "restaurant_cafe", "q": "AI social media post generator for restaurants and cafes" },
+    { "category": "social_media", "business_type": "all", "q": "AI that creates and schedules Facebook and Instagram posts for small local businesses" },
+    { "category": "email_text_marketing", "business_type": "all", "q": "AI email and text marketing for small local businesses to bring back customers" },
+    { "category": "bookkeeping_invoicing", "business_type": "all", "q": "AI bookkeeping and invoicing for small businesses that works with QuickBooks" },
+    { "category": "quotes_estimates", "business_type": "home_services", "q": "AI estimate and quote writing software for contractors and HVAC" },
+    { "category": "customer_questions", "business_type": "all", "q": "AI chatbot that answers customer questions on website and Facebook for small businesses" },
+    { "category": "inventory_ordering", "business_type": "restaurant_cafe", "q": "AI inventory and ordering forecasting for restaurants and cafes" },
+    { "category": "inventory_ordering", "business_type": "retail_shop", "q": "AI inventory management for small retail shops that works with Square or Shopify" },
+    { "category": "staff_scheduling", "business_type": "restaurant_cafe", "q": "AI staff shift scheduling for small restaurants" },
+    { "category": "sales_insights", "business_type": "restaurant_cafe", "q": "AI sales analytics and forecasting for small restaurants using Square or Toast" },
+    { "category": "inventory_ordering", "business_type": "farm_food_producer", "q": "AI tools for small farms to manage orders, inventory and farmers market sales" },
+    { "category": "all", "business_type": "all", "q": "AI apps in the Square App Marketplace for small businesses" },
+    { "category": "all", "business_type": "all", "q": "AI apps in the QuickBooks App Store for small businesses" },
+    { "category": "all", "business_type": "all", "q": "AI apps in the Clover App Market for restaurants and retail" }
+  ]
+}

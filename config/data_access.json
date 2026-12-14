@@ -1,0 +1,11 @@
+[
+  { "id": "customers", "label": "your customer list" },
+  { "id": "sales", "label": "your sales" },
+  { "id": "payments", "label": "your payments" },
+  { "id": "calendar", "label": "your calendar" },
+  { "id": "messages", "label": "your messages" },
+  { "id": "inventory", "label": "your stock" },
+  { "id": "employees", "label": "your staff info" },
+  { "id": "none", "label": "none of your business data" },
+  { "id": "unknown", "label": "We couldn't confirm what this tool can see. Ask before connecting." }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "ai-tool-finder",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "import": "tsx scripts/import-csv.ts",
+    "extract": "tsx scripts/extract.ts",
+    "discover": "tsx scripts/discover.ts",
+    "make-admin": "tsx scripts/make-admin.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "classify": "tsx scripts/classify.ts",
+    "recommend": "tsx scripts/recommend.ts",
+    "calibrate-matching": "tsx scripts/calibrate-matching.ts",
+    "check": "tsc --noEmit --incremental false && eslint && node -e \"process.env.NEXT_DIST_DIR='.next-check';require('child_process').execSync('next build',{stdio:'inherit',env:process.env})\"",
+    "merge-csv": "tsx scripts/merge-csv.ts",
+    "refresh": "tsx scripts/refresh.ts",
+    "reset-tool": "tsx scripts/reset-tool.ts",
+    "clear-owner-ask": "tsx scripts/clear-owner-ask.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

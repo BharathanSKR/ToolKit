@@ -1,0 +1,122 @@
+[
+  {
+    "id": "square",
+    "label": "Square",
+    "keywords": [
+      "square"
+    ]
+  },
+  {
+    "id": "clover",
+    "label": "Clover",
+    "keywords": [
+      "clover"
+    ]
+  },
+  {
+    "id": "toast",
+    "label": "Toast",
+    "keywords": [
+      "toast"
+    ]
+  },
+  {
+    "id": "quickbooks",
+    "label": "QuickBooks",
+    "keywords": [
+      "quickbooks",
+      "quick books",
+      "qb"
+    ]
+  },
+  {
+    "id": "google_calendar",
+    "label": "Google Calendar",
+    "keywords": [
+      "google calendar",
+      "gcal"
+    ]
+  },
+  {
+    "id": "google_business_profile",
+    "label": "Google Business Profile",
+    "keywords": [
+      "google business",
+      "google listing",
+      "google profile",
+      "google maps"
+    ]
+  },
+  {
+    "id": "gmail",
+    "label": "Gmail",
+    "keywords": [
+      "gmail"
+    ]
+  },
+  {
+    "id": "outlook",
+    "label": "Outlook",
+    "keywords": [
+      "outlook",
+      "hotmail"
+    ]
+  },
+  {
+    "id": "facebook",
+    "label": "Facebook",
+    "keywords": [
+      "facebook",
+      "fb"
+    ]
+  },
+  {
+    "id": "instagram",
+    "label": "Instagram",
+    "keywords": [
+      "instagram",
+      "insta",
+      "ig"
+    ]
+  },
+  {
+    "id": "shopify",
+    "label": "Shopify",
+    "keywords": [
+      "shopify"
+    ]
+  },
+  {
+    "id": "excel_sheets",
+    "label": "Excel or Google Sheets",
+    "keywords": [
+      "excel",
+      "spreadsheet",
+      "google sheets",
+      "sheets"
+    ]
+  },
+  {
+    "id": "jobber",
+    "label": "Jobber",
+    "keywords": [
+      "jobber"
+    ]
+  },
+  {
+    "id": "paper_none",
+    "label": "Paper / nothing yet",
+    "keywords": [
+      "paper",
+      "notebook",
+      "pen and paper",
+      "by hand",
+      "nothing",
+      "no software",
+      "whiteboard",
+      "no computer",
+      "computer stuff",
+      "nothing yet"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "restaurant_cafe",
+    "label": "Restaurant, café or bar",
+    "icon": "🍽️",
+    "short": "Restaurant, café or bar",
+    "hint": "Food and drinks"
+  },
+  {
+    "id": "salon_barber",
+    "label": "Salon, barber or spa",
+    "icon": "✂️",
+    "short": "Salon, barber or spa",
+    "hint": "Hair, nails, beauty"
+  },
+  {
+    "id": "home_services",
+    "label": "Home services (HVAC, plumbing, landscaping, cleaning)",
+    "icon": "🔧",
+    "short": "Home services",
+    "hint": "HVAC, plumbing, landscaping, cleaning"
+  },
+  {
+    "id": "retail_shop",
+    "label": "Retail shop",
+    "icon": "🛍️",
+    "short": "Shop or store",
+    "hint": "Selling products"
+  },
+  {
+    "id": "farm_food_producer",
+    "label": "Farm or food producer",
+    "icon": "🌾",
+    "short": "Farm or food maker",
+    "hint": "Growing or making food"
+  },
+  {
+    "id": "all",
+    "label": "Any business",
+    "icon": "🏪",
+    "short": "Something else",
+    "hint": "Any other business"
+  }
+]

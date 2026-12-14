@@ -1,0 +1,67 @@
+[
+  {
+    "id": "hvac-demo",
+    "name": "HVAC company (demo)",
+    "source": "Primary persona; Balaji's example in the Q&A: 'an AC company ... with a team of maybe 5 people and two vans', phone ringing while they fix units.",
+    "profile": {
+      "business_type": "home_services",
+      "team_size": "2_5",
+      "budget": "150_500",
+      "setup_by": "self",
+      "software": ["quickbooks", "google_calendar"],
+      "problems": ["missed_calls", "quotes_estimates", "reviews_reputation"]
+    }
+  },
+  {
+    "id": "rj-bentleys",
+    "name": "RJ Bentley's (bar & restaurant, College Park)",
+    "source": "Interview: Square POS since August; 'I don't know if Square has AI'; wants AI for marketing and seeing what deals others run; vendor orders twice a week; their POS installer set everything up and they'd want a company to set up AI too.",
+    "profile": {
+      "business_type": "restaurant_cafe",
+      "team_size": "20_plus",
+      "budget": "not_sure",
+      "setup_by": "help",
+      "software": ["square"],
+      "problems": ["social_media", "sales_insights", "inventory_ordering"]
+    }
+  },
+  {
+    "id": "shop-made-in-md",
+    "name": "Shop Made in MD (café + retail)",
+    "source": "Interview: 15 people; café is the time sink (prep, ordering); uses Square for sales comparisons and team app; wants forecasting and waste management tied to Square and spreadsheets; upper management decides and has someone set it up.",
+    "profile": {
+      "business_type": "restaurant_cafe",
+      "team_size": "6_20",
+      "budget": "50_150",
+      "setup_by": "team",
+      "software": ["square", "excel_sheets"],
+      "problems": ["inventory_ordering", "sales_insights", "staff_scheduling"]
+    }
+  },
+  {
+    "id": "revo-nails",
+    "name": "Revo Nails & Spa",
+    "source": "Interview: 8 people; restocks supplies every month; 'no software'; no AI; owner (and the person who set things up) wasn't there; someone else decides.",
+    "profile": {
+      "business_type": "salon_barber",
+      "team_size": "6_20",
+      "budget": "under_50",
+      "setup_by": "help",
+      "software": ["paper_none"],
+      "problems": ["inventory_ordering", "scheduling_booking"]
+    }
+  },
+  {
+    "id": "taqueria",
+    "name": "Taqueria Habaneros",
+    "source": "Interview: family business; Toast POS (expensive) + Otter online ordering; installed Toast himself; prefers authenticity and creativity; no AI that takes that away.",
+    "profile": {
+      "business_type": "restaurant_cafe",
+      "team_size": "2_5",
+      "budget": "under_50",
+      "setup_by": "self",
+      "software": ["toast"],
+      "problems": ["customer_questions", "inventory_ordering"]
+    }
+  }
+]

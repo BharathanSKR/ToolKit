@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* ToolKit: warm, positive and professional; easy to read on a phone at 9pm.
+   Light cream background, sunny orange as the main color, golden yellow for highlights.
+   Green is kept only where it MEANS "good" (✓ marks, strong trust).
+   Base 18px; all colors used for text meet WCAG AA on their backgrounds. */
+html {
+  font-size: 18px;
+  -webkit-text-size-adjust: 100%;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-heading), var(--font-inter), system-ui, sans-serif;
+
+  --color-cream: #fffaf3;
+  --color-paper: #ffffff;
+  --color-ink: #2a1f17;
+  --color-muted: #6b5a4c;
+  --color-line: #f0e4d4;
+
+  /* main color: warm orange (white text on it: 5.2:1: passes AA) */
+  --color-brand: #c2410c;
+  --color-brand-dark: #9a3412;
+  --color-brand-soft: #fff0e5;
+
+  /* highlight: golden yellow (text uses the deep amber) */
+  --color-accent: #a85a00;
+  --color-accent-soft: #fff4cc;
+  --color-sun: #fbbf24;
+
+  --color-good: #15803d;
+  --color-good-soft: #e8f6ec;
+  --color-warn: #92400e;
+  --color-warn-soft: #fef3e2;
+  --color-bad: #b42318;
+  --color-bad-soft: #fdecea;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 85% -10%, #ffe7cc 0%, transparent 60%),
+    radial-gradient(900px 400px at -10% 10%, #fff3c4 0%, transparent 55%),
+    var(--color-cream);
+  background-attachment: fixed;
+  color: var(--color-ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-heading), var(--font-inter), system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+/* Visible focus for keyboard users. */
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
+/* Gentle entrance for each step. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.35s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+}
+
+/* Warm gradient for hero/plan surfaces (white text stays above 4.5:1). */
+.bg-sunrise {
+  background: linear-gradient(135deg, #a8360a 0%, #c2410c 55%, #c94a12 100%);
+}
+
+/* Loading shimmer */
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #f6ebdd 0px, #fdf6ec 160px, #f6ebdd 320px);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}

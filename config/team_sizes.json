@@ -1,0 +1,22 @@
+[
+  {
+    "id": "solo",
+    "label": "Just me",
+    "icon": "🙋"
+  },
+  {
+    "id": "2_5",
+    "label": "2–5 people",
+    "icon": "👥"
+  },
+  {
+    "id": "6_20",
+    "label": "6–20 people",
+    "icon": "🏢"
+  },
+  {
+    "id": "20_plus",
+    "label": "More than 20",
+    "icon": "🏬"
+  }
+]

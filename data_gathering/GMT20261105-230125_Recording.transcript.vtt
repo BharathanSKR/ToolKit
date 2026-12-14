@@ -1,0 +1,1638 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.830
+Tej Anand: Turn their cameras on.
+
+2
+00:00:02.110 --> 00:00:04.250
+Tej Anand: If at all possible.
+
+3
+00:00:06.750 --> 00:00:13.709
+Tej Anand: I was gonna just say that Natalie, you were my favorite, team member, but then you turned your camera off.
+
+4
+00:00:16.770 --> 00:00:19.889
+Balaji Padmanabhan: Anyway, maybe we'll introduce ourselves.
+
+5
+00:00:20.400 --> 00:00:27.650
+Balaji Padmanabhan: Briefly, just the two of us, I mean, not all of you, of course, but,
+
+6
+00:00:27.870 --> 00:00:38.430
+Balaji Padmanabhan: I'll kick off. I'm Balaji Padmanabhan, Professor of Information Systems at the Smith School of Business, and also director of our Center for AI in Business.
+
+7
+00:00:39.980 --> 00:00:45.210
+Tej Anand: Hello everyone, my name is Tej Anand. I am a clinical professor in
+
+8
+00:00:45.520 --> 00:00:52.960
+Tej Anand: our Information Systems Department, Department of Decisions, Operations, and Information Technology.
+
+9
+00:00:53.180 --> 00:00:57.560
+Tej Anand: And I'm the academic director of the MSIS and AI program.
+
+10
+00:00:58.170 --> 00:01:01.400
+Tej Anand: And I am so happy we are doing this hackathon!
+
+11
+00:01:03.480 --> 00:01:05.090
+Balaji Padmanabhan: So,
+
+12
+00:01:05.400 --> 00:01:15.929
+Balaji Padmanabhan: Today is… was meant to be a Q&A, and… but before that, I think if it can help, Tej, we can just…
+
+13
+00:01:16.280 --> 00:01:19.010
+Balaji Padmanabhan: You know, maybe briefly introduce
+
+14
+00:01:19.120 --> 00:01:29.480
+Balaji Padmanabhan: the problem, the hackathon, very briefly, and Mary Bittle, they all got the PDFs, today, right? So, teams, you must have received the…
+
+15
+00:01:30.280 --> 00:01:34.120
+Balaji Padmanabhan: Two-pager or something that has the rules and guidelines, right?
+
+16
+00:01:35.100 --> 00:01:37.300
+Balaji Padmanabhan: Someone thumbs up if you all received it.
+
+17
+00:01:38.360 --> 00:01:45.150
+Tej Anand: Or you can give me a check mark, green… oh, that Ahsan does it. Okay, okay, they all got it, okay.
+
+18
+00:01:45.150 --> 00:02:04.049
+Balaji Padmanabhan: Yeah, yeah, so I think, you know, you may or may not have had the opportunity to read it in full, and so maybe Tej and I can briefly give you high level, but we encourage you to read the document, right? Because that's going to be… that has more information than what we may tell you at this point.
+
+19
+00:02:04.180 --> 00:02:07.209
+Balaji Padmanabhan: But what we are hoping to do
+
+20
+00:02:07.550 --> 00:02:24.600
+Balaji Padmanabhan: is, this is… this hackathon is part of a year-long initiative. I think that some of you would have probably understood from the flyer as well. And, what we would like to do is we are trying to make it easy for small businesses to use AI.
+
+21
+00:02:25.190 --> 00:02:35.679
+Balaji Padmanabhan: And our focus here, like, small business is very broad. Our focus is primarily Main Street small businesses, so the term Main Street in the US
+
+22
+00:02:35.680 --> 00:02:52.730
+Balaji Padmanabhan: gets used to, you know, refer to small businesses on, you know, like, most of these smaller towns have actually a street called Main Street, and you'll see restaurants, hairdressers, and so on and so forth, right? But broadly, like, you know, small… most of you
+
+23
+00:02:52.740 --> 00:02:57.290
+Balaji Padmanabhan: Come from backgrounds or areas where you've seen small businesses around you, and we want to
+
+24
+00:02:57.340 --> 00:03:01.950
+Balaji Padmanabhan: help them find AI solutions that can benefit them.
+
+25
+00:03:02.210 --> 00:03:13.069
+Balaji Padmanabhan: As well as we're also interested in rural small businesses, right? Places that are, in places in Maryland that are not as connected to
+
+26
+00:03:13.070 --> 00:03:26.150
+Balaji Padmanabhan: maybe cities, and the kinds of AI tools that can help them. What we want to eventually get to is we want to build a platform where if you are… and that's what this hackathon is asking you to build a prototype for.
+
+27
+00:03:26.950 --> 00:03:31.760
+Balaji Padmanabhan: We want to build a platform where a small business owner can just go.
+
+28
+00:03:31.900 --> 00:03:36.829
+Balaji Padmanabhan: and find all the AI tools that can help him or her.
+
+29
+00:03:37.200 --> 00:03:47.370
+Balaji Padmanabhan: Right? Now, in addition to finding it, obviously we want to build it out thoughtfully so that we don't surface dangerous AI tools.
+
+30
+00:03:47.410 --> 00:03:58.199
+Balaji Padmanabhan: Right? There are lots of AI tools that could help small businesses, but made by scammers sitting somewhere else in the world that want to cause trouble. Right? And so, as we build this
+
+31
+00:03:59.450 --> 00:04:05.429
+Balaji Padmanabhan: this platform where they can come and find these AI systems that can help them.
+
+32
+00:04:05.760 --> 00:04:24.700
+Balaji Padmanabhan: This is where your creativity comes in. How should this look? If you put yourself in the shoes of a hairdresser, or a restaurant, or a farmer, right? And you come, what system would you want, right? What should it look like? And behind, like, what kind of architecture?
+
+33
+00:04:25.040 --> 00:04:27.149
+Balaji Padmanabhan: Would support the kinds of
+
+34
+00:04:27.220 --> 00:04:46.370
+Balaji Padmanabhan: things, the features we want to provide. So I'll stop talking there, because I think that's the platform we want to build 6 months from now, and the Hack-a-thon is a way for us to identify people who have good visions for what that prototype may look like. And as we had mentioned.
+
+35
+00:04:46.440 --> 00:05:05.869
+Balaji Padmanabhan: we will… our hope is to select nine teams for the finalists, who will come in and make presentations. We have cash prizes, for each of the 9 teams. We've announced a minimum of $1,500 per team if you are selected as part of the nine. And there is a chance that some students will be hired in the spring.
+
+36
+00:05:06.120 --> 00:05:09.519
+Balaji Padmanabhan: To continue to work with us, on this project.
+
+37
+00:05:09.810 --> 00:05:16.970
+Balaji Padmanabhan: So Tej, you know, I'll just turn it to you if you want to add anything, and then we can make it Q&A for the remaining time.
+
+38
+00:05:17.810 --> 00:05:20.559
+Tej Anand: Yeah, great, and Balaji, that was very well said.
+
+39
+00:05:21.240 --> 00:05:28.860
+Tej Anand: And, you know, I… Balaji specifically mentioned Main Street businesses, small businesses, rural businesses.
+
+40
+00:05:29.540 --> 00:05:31.870
+Tej Anand: the thesis that Balaji and I have
+
+41
+00:05:32.770 --> 00:05:41.309
+Tej Anand: Are that there are several constituencies in our economic system that… Are not benefiting
+
+42
+00:05:41.480 --> 00:05:49.770
+Tej Anand: from the productivity and growth benefits that technology in general, and AI in particular, can offer.
+
+43
+00:05:50.610 --> 00:06:07.509
+Tej Anand: And by these businesses, by not benefiting, they overall hurt our economy. They overall hurt the U.S. economy. Because these constituencies are major drivers, major engines for employment and for our growth.
+
+44
+00:06:07.670 --> 00:06:13.159
+Tej Anand: So, what we are doing here, it might just seem like we are building a platform.
+
+45
+00:06:13.720 --> 00:06:26.780
+Tej Anand: But really, it has the potential to supercharge economic growth for the U.S, and get more people who are today deprived. And we actually, Balaji and I actually think
+
+46
+00:06:26.970 --> 00:06:35.270
+Tej Anand: These people are positioned better to harness these tools than even the larger companies. So that's kind of where we are going.
+
+47
+00:06:35.420 --> 00:06:44.540
+Tej Anand: Now, what I would like to say is that in addition to the requirements and the descriptions that Balaji and I laid out.
+
+48
+00:06:45.440 --> 00:06:51.059
+Tej Anand: What we are most excited about is to see your creativity.
+
+49
+00:06:51.550 --> 00:07:00.670
+Tej Anand: Your initiative, what you will bring to the table, because we truly believe That what you can offer
+
+50
+00:07:00.920 --> 00:07:11.110
+Tej Anand: is a lot more than we might even, you know, foresee. Even though this is our design, this is our kind of thesis, our research.
+
+51
+00:07:11.380 --> 00:07:17.479
+Tej Anand: We are really looking forward to you all participating and making a difference.
+
+52
+00:07:21.770 --> 00:07:30.480
+Balaji Padmanabhan: All right, so we'll turn it to you all for questions. There are, you know, obviously additional information Tej and I can,
+
+53
+00:07:30.620 --> 00:07:36.509
+Balaji Padmanabhan: shared a little later. But, we wanted to quickly see if,
+
+54
+00:07:36.620 --> 00:07:42.179
+Balaji Padmanabhan: you all have questions. Maybe the easiest will be just, you know, click on raise hands, and we can
+
+55
+00:07:42.520 --> 00:07:45.780
+Balaji Padmanabhan: Take turns, you know, calling you, if you don't mind.
+
+56
+00:07:58.290 --> 00:07:59.160
+Tej Anand: Go ahead, Sai.
+
+57
+00:08:08.190 --> 00:08:09.899
+Balaji Padmanabhan: Yes, Sai Krishna, go ahead.
+
+58
+00:08:11.270 --> 00:08:15.229
+Venkata Gollangi: Oh, hey, professors, good evening.
+
+59
+00:08:17.280 --> 00:08:22.880
+Venkata Gollangi: Yeah, so my question was, the rubric mentioned that we'd be…
+
+60
+00:08:23.740 --> 00:08:26.430
+Venkata Gollangi: Judged based on the depth of our…
+
+61
+00:08:27.590 --> 00:08:31.679
+Venkata Gollangi: project of the platform. So, I just had a question…
+
+62
+00:08:32.380 --> 00:08:33.460
+Pramukh Bhushan: So…
+
+63
+00:08:33.900 --> 00:08:40.079
+Venkata Gollangi: Should this be… Like, broad, like, for a bunch of different small businesses, or…
+
+64
+00:08:40.549 --> 00:08:45.900
+Venkata Gollangi: Do you want us to, like, curate it to, like, a particular category of small businesses?
+
+65
+00:08:46.300 --> 00:08:56.219
+Venkata Gollangi: Because if we're going, like, diverse, if we're, like, hitting a broad variety of categories of different small businesses, then…
+
+66
+00:08:56.560 --> 00:08:58.790
+Venkata Gollangi: How would we also ensure depth?
+
+67
+00:08:59.170 --> 00:09:01.999
+Venkata Gollangi: If that's what we're also being graded for.
+
+68
+00:09:05.290 --> 00:09:08.760
+Balaji Padmanabhan: Now, remember that it's the architecture.
+
+69
+00:09:09.020 --> 00:09:16.310
+Balaji Padmanabhan: Right? It's a good question, and if you look at… The user of this system?
+
+70
+00:09:16.660 --> 00:09:18.519
+Balaji Padmanabhan: It could be any small business.
+
+71
+00:09:18.660 --> 00:09:28.350
+Balaji Padmanabhan: Right? So it could be… but I think what we're saying is, if you focus on Main Street and Rural, that's still a big group, right? We would ideally want
+
+72
+00:09:28.460 --> 00:09:38.470
+Balaji Padmanabhan: the prototype to address any small business here, and that's up to you to see how you would then design the architecture so that it can serve
+
+73
+00:09:38.600 --> 00:09:44.499
+Balaji Padmanabhan: all of these, different needs. What is realistic is that
+
+74
+00:09:44.810 --> 00:09:48.420
+Balaji Padmanabhan: Maybe the designs that you build may not have
+
+75
+00:09:48.580 --> 00:10:03.420
+Balaji Padmanabhan: all the AI tools that are out there yet, but the architecture that you have and the prototype that you're showing reflects that, yes, this is possible, right? So remember, one of the things that we had in the video was to say that if you had 16 weeks.
+
+76
+00:10:03.820 --> 00:10:10.979
+Balaji Padmanabhan: what would you do, right? How would you improve what you were doing? And that's where you can talk about, you know, the…
+
+77
+00:10:11.050 --> 00:10:24.050
+Balaji Padmanabhan: improving the… enhancing the depth, right? So you have an opportunity to comment on saying, hey, look, in 2 days we were able to do this, but if we had 16 weeks to work with you guys to help build this out, this is how we would,
+
+78
+00:10:24.550 --> 00:10:26.789
+Balaji Padmanabhan: Extended. Does that make sense?
+
+79
+00:10:27.400 --> 00:10:29.619
+Venkata Gollangi: Yeah, no, definitely. Thank you.
+
+80
+00:10:30.880 --> 00:10:31.770
+Tej Anand: Nishanth?
+
+81
+00:10:32.700 --> 00:10:48.669
+Nishanth Yeniebera: Yeah, yeah. My question is, the brief says that tools need to be discovered by the platform, so for the MVP, does… do judges want something that's, like, actually actively, like, performing live discovery and crawling and doing APIs, or can it just be done on, like, a pre-provided, like, dataset?
+
+82
+00:10:48.710 --> 00:10:53.479
+Balaji Padmanabhan: I mean, so think about it, like, if this was being deployed, right?
+
+83
+00:10:53.480 --> 00:10:53.920
+Nishanth Yeniebera: Okay.
+
+84
+00:10:53.920 --> 00:10:57.900
+Balaji Padmanabhan: If you were deploying it, and the whole solution was live now.
+
+85
+00:10:58.890 --> 00:11:03.660
+Balaji Padmanabhan: Even in a deployed platform, the deployed platform doesn't have to do real-time crawling.
+
+86
+00:11:03.970 --> 00:11:04.470
+Nishanth Yeniebera: Yeah.
+
+87
+00:11:04.470 --> 00:11:12.090
+Balaji Padmanabhan: Right? Because, you know, the number of AI tools that could possibly help small businesses
+
+88
+00:11:12.200 --> 00:11:14.990
+Balaji Padmanabhan: It's not changing by the second, right?
+
+89
+00:11:15.440 --> 00:11:35.060
+Balaji Padmanabhan: this is not a case where real-time… it's not as if you're building a platform, let's say, where you have to tell people, what's happening in my neighborhood right now, you need… you need to pull real-time news in, right? But this platform is, you know, highlighting AI tools that can help. It doesn't have to pull in in real time, right? You could… that's up to your groups to think about.
+
+90
+00:11:35.150 --> 00:11:53.469
+Balaji Padmanabhan: Maybe periodic refreshes, but when you're… maybe you've created a database at the back end of current tools. These are design decisions for you to think through. The only thing that I would suggest is that the uses of these don't necessarily require real-time pulling.
+
+91
+00:11:53.910 --> 00:11:54.530
+Nishanth Yeniebera: Okay.
+
+92
+00:11:54.760 --> 00:11:55.789
+Nishanth Yeniebera: Okay, yeah, that makes.
+
+93
+00:11:55.790 --> 00:11:58.629
+Tej Anand: That makes sense. I'll explain, Nishanth, I'll explain on that.
+
+94
+00:11:58.800 --> 00:12:05.320
+Tej Anand: Use… like, don't assume discovery means automated discovery.
+
+95
+00:12:05.930 --> 00:12:06.470
+Nishanth Yeniebera: Yeah.
+
+96
+00:12:06.690 --> 00:12:10.490
+Tej Anand: So, take a broader meaning of the word discovery.
+
+97
+00:12:11.720 --> 00:12:15.520
+Tej Anand: And… but this platform should also not be static.
+
+98
+00:12:15.950 --> 00:12:25.540
+Tej Anand: Yeah. This platform should be able to grow, and your architecture should show How it can accommodate that growth.
+
+99
+00:12:25.880 --> 00:12:30.999
+Tej Anand: So… What does discovery look like for you, from your perspective?
+
+100
+00:12:31.690 --> 00:12:32.290
+Nishanth Yeniebera: Okay.
+
+101
+00:12:32.290 --> 00:12:32.940
+Tej Anand: Okay.
+
+102
+00:12:33.350 --> 00:12:35.089
+Nishanth Yeniebera: Alright, awesome. Thank you so much.
+
+103
+00:12:36.070 --> 00:12:51.720
+Balaji Padmanabhan: And I know there are some questions in chat as well, but we'll get to the ones who have their hands up here on Zoom. To the extent possible that you can ask, it may be easier for us than on chat. We'll get to the chat one, but Abdulraman, do you want to go ahead?
+
+104
+00:12:51.840 --> 00:12:52.410
+Balaji Padmanabhan: ridiculous.
+
+105
+00:12:52.410 --> 00:13:01.720
+Abdelruhman Shaat: Hi, good evening, everyone. I just had a question about, are there any out-of-scope requirements, things like rate limiting, authentication when it comes to
+
+106
+00:13:01.910 --> 00:13:04.970
+Abdelruhman Shaat: the MVP, at least, that we have to showcase.
+
+107
+00:13:05.980 --> 00:13:10.590
+Balaji Padmanabhan: No, I mean, we don't… not… not… Nothing out of scope, yeah.
+
+108
+00:13:10.810 --> 00:13:16.469
+Abdelruhman Shaat: So, you have to build a full working application, like, in production, basically?
+
+109
+00:13:18.480 --> 00:13:36.330
+Balaji Padmanabhan: prototype, as long as the functionality can be tested, right? Like, we provide a link where we can test and see, like, no… again, going back to the response to the previous question, nothing has to be done in real time, right? There's no external API that… but whatever link that you provide, the prototype should
+
+110
+00:13:36.790 --> 00:13:44.260
+Balaji Padmanabhan: work to the extent. I mean, if there are things that don't work, you can have it there and say, look, you know, not live yet, or whatever, right?
+
+111
+00:13:44.990 --> 00:13:47.429
+Tej Anand: again, I like what Balaji's saying, is that
+
+112
+00:13:47.640 --> 00:13:51.550
+Tej Anand: We are not gonna say explicitly, this is out of scope.
+
+113
+00:13:51.850 --> 00:13:52.600
+Tej Anand: Okay.
+
+114
+00:13:53.170 --> 00:13:58.020
+Tej Anand: But we are not tell… you know, we've given you some requirements, right?
+
+115
+00:13:58.220 --> 00:14:00.200
+Tej Anand: We want those to be met.
+
+116
+00:14:00.610 --> 00:14:04.680
+Tej Anand: And then you can say that for what we are submitting.
+
+117
+00:14:05.010 --> 00:14:07.230
+Tej Anand: We put these out of scope.
+
+118
+00:14:07.360 --> 00:14:14.720
+Tej Anand: Because we believe these are standard, and can be easily built, and we would have done it this way.
+
+119
+00:14:15.200 --> 00:14:17.530
+Tej Anand: So you can make those choices.
+
+120
+00:14:19.950 --> 00:14:21.189
+Abdelruhman Shaat: Okay, I see.
+
+121
+00:14:21.190 --> 00:14:21.930
+Tej Anand: Okay.
+
+122
+00:14:22.220 --> 00:14:23.590
+Abdelruhman Shaat: All right, thank you so much.
+
+123
+00:14:24.450 --> 00:14:41.989
+Balaji Padmanabhan: Yeah, sure. Again, whether, you know, scope or not scope, just remember the analogy, we used the term Angie's List as an analogy. Now, Tej and I are, you know, not particularly young, right? So, Tej is maybe not me.
+
+124
+00:14:41.990 --> 00:14:44.120
+Tej Anand: He's definitely younger than me.
+
+125
+00:14:44.120 --> 00:15:00.880
+Balaji Padmanabhan: The reason I bring that up is that Angie's List came up over 20 years ago, right? I don't know when it first came up, but right now I think it's just called Angie's, and the analogy was that when Angie's List first came up, it was, you know, if you are a homeowner.
+
+126
+00:15:01.470 --> 00:15:10.060
+Balaji Padmanabhan: And you have so many problems, right? You need some… you need to find a plumber, you need to find a roofer, you have a contractor, something went wrong in your house.
+
+127
+00:15:10.290 --> 00:15:24.630
+Balaji Padmanabhan: You know, your kitchen sink, you know, needs to be replaced, you want to change the flooring, there's so many needs that a homeowner has, and Angie's List was the first platform that came up with the idea that
+
+128
+00:15:25.170 --> 00:15:34.409
+Balaji Padmanabhan: From here, you can connect directly to all contractors. We will build a database of contractors in every possible use case you can think of.
+
+129
+00:15:34.770 --> 00:15:53.289
+Balaji Padmanabhan: And because you also care about the quality, we'll build a review system on top, so that users can provide feedback, etc, so that you can use this to find the right contractor for your job, right? So that's why when we, in the description, we had said, think about this as an Angie's List
+
+130
+00:15:53.290 --> 00:16:05.700
+Balaji Padmanabhan: for AI tools for small business, right? And the analogy for us made sense, because when you look at it from a small business perspective, it is that, can you come to this platform?
+
+131
+00:16:06.860 --> 00:16:08.700
+Balaji Padmanabhan: Right? With whoever you are.
+
+132
+00:16:09.010 --> 00:16:12.869
+Balaji Padmanabhan: And then use this platform to find the AI tools that can help you.
+
+133
+00:16:13.260 --> 00:16:31.399
+Balaji Padmanabhan: In your life, right? As a small business. So that was the analogy that we made. So with respect to that, the reason I bring it up is that, therefore, the only things that are out of scope are out of scope with respect to… somehow it doesn't fit that requirement, right? You're doing something that is…
+
+134
+00:16:31.540 --> 00:16:34.220
+Balaji Padmanabhan: You know, unrelated to what we had just asked there.
+
+135
+00:16:36.330 --> 00:16:39.330
+Balaji Padmanabhan: Thank you. So, Swadhin, I think you had your…
+
+136
+00:16:40.620 --> 00:16:51.300
+Swadhin Nagulpelli: Yeah, hi, Professor. So, like, I had a follow-up, on the previous question. So, like, how exactly should our, MVP look like? I mean, can we…
+
+137
+00:16:51.300 --> 00:17:02.450
+Swadhin Nagulpelli: just create a wireframe using Figma or Canva, something like this, like, without the backend, or, like, it should be a fully, like, working prototype or MVP.
+
+138
+00:17:03.310 --> 00:17:07.780
+Balaji Padmanabhan: And unfortunately, I think Tej and I will not give you an answer that you like.
+
+139
+00:17:07.780 --> 00:17:25.269
+Balaji Padmanabhan: I think in hackathons like this, it always depends on what the others are doing, right? Because we are going to be using judges, we are going to be sharing your submissions with them, and they're going to be giving us their recommendations on the best submissions, and then we are going to review those to pick the finalists.
+
+140
+00:17:25.270 --> 00:17:26.680
+Balaji Padmanabhan: So there's a lot of…
+
+141
+00:17:26.690 --> 00:17:30.949
+Balaji Padmanabhan: process that goes into this, and how judges evaluate submissions.
+
+142
+00:17:31.010 --> 00:17:37.050
+Balaji Padmanabhan: So that's where I think, It will depend on…
+
+143
+00:17:37.730 --> 00:17:44.650
+Balaji Padmanabhan: what the others are doing, right? To some extent. So, Tej, I'm sorry, do you have any…
+
+144
+00:17:44.870 --> 00:17:47.699
+Tej Anand: I mean, I was gonna be more direct and say.
+
+145
+00:17:48.120 --> 00:17:52.620
+Tej Anand: I think our expectation was code, real code, not just screenshots.
+
+146
+00:17:53.680 --> 00:18:07.749
+Balaji Padmanabhan: Like, not everything has to necessarily be complete, right, or work. That's why we said, look, this is something that may take 16 weeks to fully build out, but what would a prototype look like, right, where some things can be shown to work.
+
+147
+00:18:07.870 --> 00:18:13.229
+Balaji Padmanabhan: In a way in which we can understand and we can see how it can scale.
+
+148
+00:18:15.400 --> 00:18:15.940
+Swadhin Nagulpelli: Yeah.
+
+149
+00:18:15.940 --> 00:18:32.139
+Balaji Padmanabhan: So that's why, for example, you know, in the requirements of what we want you to submit, we said submit a link that represents a prototype that we can test. Not everything in that prototype has to work, but at least it's something we can go and look at to see what your platform may look like.
+
+150
+00:18:32.430 --> 00:18:42.909
+Balaji Padmanabhan: But in addition to that, we had asked that you submit a 10-minute video. And in the video, you have a lot of opportunity to say what ideas you have that you have not yet built in.
+
+151
+00:18:43.680 --> 00:18:49.670
+Balaji Padmanabhan: Right? Because you can report what you've done, and then you can say, look, but these are additional things that we
+
+152
+00:18:50.050 --> 00:19:01.350
+Balaji Padmanabhan: plan to do if we had 16 weeks, if we joined, etc, right? So that's why we have given you the combination… the option of… not option, but the requirement to submit both the link as well as the
+
+153
+00:19:01.810 --> 00:19:16.070
+Balaji Padmanabhan: video. So, Tej… I think, should we address the question in the chat, and then come back to Nishanth? So, if Abdul Rahman and Swadhan, if you guys are done, just, you know, maybe lower your hands on Zoom.
+
+154
+00:19:16.210 --> 00:19:17.519
+Balaji Padmanabhan: So that way we know…
+
+155
+00:19:17.520 --> 00:19:20.489
+Tej Anand: I'm seeing only one question on chat from… Yes.
+
+156
+00:19:20.800 --> 00:19:24.550
+Tej Anand: shrewd… should, should HC
+
+157
+00:19:24.860 --> 00:19:29.950
+Tej Anand: Or should see? Yes. What exactly makes an AI tool stand out in the competition?
+
+158
+00:19:30.200 --> 00:19:33.320
+Tej Anand: And what kind of impact are you looking for us to create?
+
+159
+00:19:33.320 --> 00:19:42.810
+Balaji Padmanabhan: So, the only thing I'll maybe comment on that question is… It's not an AI tool.
+
+160
+00:19:42.810 --> 00:19:43.240
+Tej Anand: Yeah.
+
+161
+00:19:43.240 --> 00:19:52.230
+Balaji Padmanabhan: Necessarily, right? This is a platform that can help a small business find all the AI tools that are useful for them. The platform itself
+
+162
+00:19:52.820 --> 00:19:56.990
+Balaji Padmanabhan: you know, doesn't… may or may not be an AI tool, depending on what you're…
+
+163
+00:19:57.100 --> 00:20:13.120
+Balaji Padmanabhan: thinking of the platform itself, right? Think of it as it can be as simple as a website or an app. It's up to you, how you're thinking of this. But through that platform, small businesses should be able to find the AI tools that can help them.
+
+164
+00:20:13.510 --> 00:20:15.330
+Balaji Padmanabhan: Right, if that makes sense.
+
+165
+00:20:15.530 --> 00:20:22.069
+Balaji Padmanabhan: Right, so that's what we are, clarifying. The one thing that we…
+
+166
+00:20:22.280 --> 00:20:31.709
+Balaji Padmanabhan: Again, like, the best way… the only way we can sort of give you is put yourself in the shoes of a small business that doesn't know much about AI. They want help.
+
+167
+00:20:32.530 --> 00:20:34.999
+Balaji Padmanabhan: Can they go to a platform and find
+
+168
+00:20:35.510 --> 00:20:37.750
+Balaji Padmanabhan: Things that can help then, right?
+
+169
+00:20:37.900 --> 00:20:56.109
+Balaji Padmanabhan: what do they need to say to this platform, right, in order to discover those tools. The one caveat that I think Tej and I had spoken about is that in the interface, maybe at least for this hackathon, we are not expecting any voice-based interface to that platform.
+
+170
+00:20:56.390 --> 00:21:06.929
+Balaji Padmanabhan: Right? Like, so that you don't have to spend money on Levin Labs or other things to build… like, it's possible that some of the AI tools that can help small businesses are voice AI tools.
+
+171
+00:21:06.930 --> 00:21:19.309
+Balaji Padmanabhan: Right, so naturally, small businesses need help, and somebody calls as they're working on a job, you want an AI tool to be able to take the call and make an appointment, etc. So that is a tool that should be discoverable.
+
+172
+00:21:19.370 --> 00:21:30.959
+Balaji Padmanabhan: But the interface itself that you're building doesn't need… it's not like if I'm a hairdresser or a, you know, AC company looking for how AI can help me.
+
+173
+00:21:31.360 --> 00:21:33.959
+Balaji Padmanabhan: It's not that I need to talk to your platform.
+
+174
+00:21:34.210 --> 00:21:48.339
+Balaji Padmanabhan: to find these tools, right? I can go to a website at night after my work is done, and find, right? So that's where the interface to the platform itself doesn't have to be voice, so if you're planning effort, etc, maybe don't plan it in that direction.
+
+175
+00:21:48.780 --> 00:21:53.650
+Balaji Padmanabhan: But that said, some of the AI tools that are discoverable may well be
+
+176
+00:21:53.870 --> 00:21:59.010
+Balaji Padmanabhan: AI tools that process voice, right? Customers calling in for a calendar appointment.
+
+177
+00:21:59.530 --> 00:22:00.769
+Balaji Padmanabhan: And things like that.
+
+178
+00:22:01.310 --> 00:22:02.710
+Balaji Padmanabhan: Pramukh?
+
+179
+00:22:04.390 --> 00:22:17.679
+Pramukh Bhushan: Yeah. Chris, thank you guys so much for your time. So, when you mean, make AI tools discoverable, do you mean, like, we need, like, multiple, like, AI tools available, or if we have a core service for our platform.
+
+180
+00:22:17.720 --> 00:22:29.399
+Pramukh Bhushan: We can just have, like, we use AI in this specific way to solve this specific problem. So, like, are you expecting us to solve, like, multiple problems with AI, or just, like, if it's fine, just solve, like, one main core problem?
+
+181
+00:22:29.850 --> 00:22:43.339
+Balaji Padmanabhan: So, I think maybe some of our description may have been unnecessarily complex, so when we say, make AI tools discoverable, again, you know, put yourself closest to the problem we are trying to solve.
+
+182
+00:22:43.490 --> 00:22:47.350
+Balaji Padmanabhan: Right? You're an AC company running an AC business.
+
+183
+00:22:47.710 --> 00:22:50.980
+Balaji Padmanabhan: you want to find all the AI tools that can help you.
+
+184
+00:22:51.880 --> 00:22:53.599
+Balaji Padmanabhan: The platform should help.
+
+185
+00:22:53.780 --> 00:22:55.320
+Balaji Padmanabhan: With that goal.
+
+186
+00:22:55.680 --> 00:23:06.430
+Balaji Padmanabhan: Right? So when we say, make the AI tools discoverable, it means what are all the AI tools that exist out there that could help this AC company?
+
+187
+00:23:07.040 --> 00:23:13.320
+Balaji Padmanabhan: That is running around fixing ACs, installing ACs in thousands of homes with a team of maybe 5 people.
+
+188
+00:23:13.580 --> 00:23:14.860
+Balaji Padmanabhan: And two vans.
+
+189
+00:23:15.090 --> 00:23:22.629
+Balaji Padmanabhan: Right? And how will they find those AI tools? Through your platform, so that they know how to integrate it into their operations.
+
+190
+00:23:23.120 --> 00:23:28.570
+Balaji Padmanabhan: Right? That's what we mean by making the AI tools discoverable.
+
+191
+00:23:28.720 --> 00:23:40.209
+Balaji Padmanabhan: So that there's one place they can all go to where they can find all the AI tools that can help them, right? That's the point. And I'll reiterate what an earlier person had asked.
+
+192
+00:23:40.620 --> 00:23:55.080
+Balaji Padmanabhan: Is there a real-time component? Do you have to go and search? No, right? And the reason for the no is that it's not as if the number of AI tools that can help a small business is in the billions, and it's changing every second.
+
+193
+00:23:55.340 --> 00:24:08.709
+Balaji Padmanabhan: Right? There are already a whole bunch which are out there, and it's… periodically you can go and see if there are any updates, right? Maybe once a week, once a month. Like, you can go and find newer solutions. There's no need to do this on a…
+
+194
+00:24:09.700 --> 00:24:11.120
+Balaji Padmanabhan: Real-time basis.
+
+195
+00:24:11.290 --> 00:24:15.470
+Balaji Padmanabhan: does that help answer? Because sometimes, you know, the text is not very…
+
+196
+00:24:16.150 --> 00:24:28.650
+Balaji Padmanabhan: clear in what it means. I don't want you to overcomplicate it. Again, be closest to the problem we are trying to solve, right? I think what we are trying to do is we're trying to create a platform where if you're any small business.
+
+197
+00:24:28.780 --> 00:24:33.249
+Balaji Padmanabhan: in the state of Maryland, which is our scope, but that applies to other states as well.
+
+198
+00:24:33.620 --> 00:24:37.520
+Balaji Padmanabhan: Can you come to this platform and find all the AI tools that can help you?
+
+199
+00:24:37.760 --> 00:24:39.390
+Balaji Padmanabhan: That's the main goal.
+
+200
+00:24:40.240 --> 00:24:41.540
+Pramukh Bhushan: Sounds good, thank you so much.
+
+201
+00:24:41.540 --> 00:24:43.720
+Balaji Padmanabhan: Yeah, sorry, Nishant, you've been very patient.
+
+202
+00:24:44.000 --> 00:25:03.589
+Nishanth Yeniebera: That's fine. So I had two questions regarding the demo that we're submitting on Sunday. In regards to the fact that we're submitting with the link and the video, in the event that we're selected for a finalist, can… can the, like, the built version that we made, can it be more progressed by the time we're presenting it, or is it… are we trying to keep it the same version?
+
+203
+00:25:04.310 --> 00:25:11.690
+Balaji Padmanabhan: That's a great question, and, I would say there's, you know.
+
+204
+00:25:11.890 --> 00:25:18.910
+Balaji Padmanabhan: the link that you provided, you know, I'll leave it open to the groups to… The video is…
+
+205
+00:25:19.070 --> 00:25:21.160
+Balaji Padmanabhan: you know, doesn't change, right? So…
+
+206
+00:25:21.160 --> 00:25:21.700
+Nishanth Yeniebera: beam.
+
+207
+00:25:21.860 --> 00:25:24.129
+Balaji Padmanabhan: And the functionalities in the link?
+
+208
+00:25:24.290 --> 00:25:26.640
+Balaji Padmanabhan: You know, can be improved.
+
+209
+00:25:26.640 --> 00:25:27.779
+Tej Anand: Gonna be announced.
+
+210
+00:25:27.780 --> 00:25:40.840
+Balaji Padmanabhan: Yeah, can be increased, can be enhanced. We are open to that. I don't see any reason why to prevent any team from doing that. Particularly because if a team is selected into the finalists, they're already guaranteed $1,500, right? So if they don't.
+
+211
+00:25:40.840 --> 00:25:41.340
+Nishanth Yeniebera: Yeah, yeah.
+
+212
+00:25:41.340 --> 00:25:44.869
+Balaji Padmanabhan: They don't want to make any enhancements, they don't really have to.
+
+213
+00:25:45.030 --> 00:25:54.650
+Balaji Padmanabhan: Right? They're still walking away with price money. But for the ones that do want to, I don't see any reason why, you know, they cannot continue to do that.
+
+214
+00:25:55.180 --> 00:26:04.920
+Nishanth Yeniebera: Yeah, okay, that makes sense. And in regards to judging, are we assuming that judges are using our app like a typical, like, small business owner, or will they be approaching it with a structured rubric?
+
+215
+00:26:05.470 --> 00:26:20.020
+Balaji Padmanabhan: So, another excellent question. We are primarily going to be using, relying on faculty, PhD students, and maybe some advisory council members to review your submissions.
+
+216
+00:26:20.020 --> 00:26:26.339
+Balaji Padmanabhan: And, so they are not going to… we are not sending this out to small businesses. But that.
+
+217
+00:26:26.340 --> 00:26:26.670
+Nishanth Yeniebera: Okay.
+
+218
+00:26:26.920 --> 00:26:45.019
+Balaji Padmanabhan: they're all familiar… I think all of them understand the small business ecosystem really well. So I suspect that, they'll look at it from that perspective, and so Tej and I will… the two of us will go through all your links, the prototype submissions, the two of us will go through all… every.
+
+219
+00:26:45.020 --> 00:26:46.999
+Tej Anand: And we will make the decisions.
+
+220
+00:26:47.000 --> 00:26:47.360
+Balaji Padmanabhan: Yeah.
+
+221
+00:26:47.360 --> 00:26:49.389
+Tej Anand: We're seeking input from others.
+
+222
+00:26:49.580 --> 00:27:02.109
+Tej Anand: But the eventual judging and decision-making is with the two of us. And just so you all know, we've been working… Balaji and I, and our school, has been working in the small business space now for…
+
+223
+00:27:02.380 --> 00:27:06.230
+Tej Anand: At least the last 18 to 20 months, Balaji, if I'm not mistaken.
+
+224
+00:27:06.230 --> 00:27:06.780
+Balaji Padmanabhan: Yep.
+
+225
+00:27:07.640 --> 00:27:12.179
+Balaji Padmanabhan: So, what we're doing is we're sending… we will send the videos in particular.
+
+226
+00:27:12.210 --> 00:27:30.289
+Balaji Padmanabhan: Right? We'll send the links too, but we're not expecting the other faculty and PhDs to necessarily go through the links, but they'll go through the videos, but in the video, you can also showcase your prototype, right? In that 10-minute video, you have plenty of time to showcase your prototype. Just assume that those judges are primarily going to be looking at the videos.
+
+227
+00:27:30.380 --> 00:27:48.100
+Balaji Padmanabhan: so that they are not in real time going and clicking on the links. The people who are going to be clicking on the links are Tej and I. Like, we will… we will go through all your links, and we guarantee that we'll do that. The others we use, they're going to be looking at your videos, and they will help us identify which
+
+228
+00:27:48.220 --> 00:27:57.460
+Balaji Padmanabhan: short list to focus on. So, it's quite possible that each judge may get, let's say, 10 submissions, and pick their best 4.
+
+229
+00:27:57.940 --> 00:28:16.510
+Balaji Padmanabhan: And so, if a finalist wants to… if a team has to be picked, you know, into a finalist, maybe they need to be seen in the top four by a judge, right? So, for some reason, if a judge says, you know, doesn't pick, then maybe you don't get picked. And that's the subjective nature of this process.
+
+230
+00:28:16.620 --> 00:28:26.250
+Balaji Padmanabhan: That we have to unfortunately apologize to all of you, right? This… all of these things are subjective by nature, and there's not much that
+
+231
+00:28:26.400 --> 00:28:42.359
+Balaji Padmanabhan: we can control. It's just that, like, through your… I think what I would say is, it's not… therefore, it's not just the link that's important, it's the quality of the video, and how you show your prototype, how you make a case for it in the video, that's going to be as important.
+
+232
+00:28:42.360 --> 00:28:46.950
+Balaji Padmanabhan: Because the judges who are going to give us input, they're going to be looking at your video.
+
+233
+00:28:46.970 --> 00:28:56.470
+Balaji Padmanabhan: Primarily. Because think of it, you know, with the time they have, instead of clicking on the link and exploring, if your video just shows that already, that saves them time.
+
+234
+00:28:56.820 --> 00:29:01.200
+Balaji Padmanabhan: Right? And that also makes it easier for you, because in case some of those links don't work.
+
+235
+00:29:01.440 --> 00:29:21.229
+Balaji Padmanabhan: when you submit, at least in the video, you know that it works, right? Because maybe something's, you know, changed between your submission and the actual link. That way, in the video, whatever you show is primarily going to be seen by the others. But of course, there has to be a consistency between what the video's showing and what the link is doing.
+
+236
+00:29:21.480 --> 00:29:24.029
+Balaji Padmanabhan: Right? And that Tej and I will verify.
+
+237
+00:29:24.840 --> 00:29:26.770
+Nishanth Yeniebera: Okay, awesome. Thank you so much.
+
+238
+00:29:28.600 --> 00:29:29.750
+Balaji Padmanabhan: Yes, Israel?
+
+239
+00:29:31.580 --> 00:29:42.389
+Israel Ogwu: Hello, sir. First, thank you guys so much for putting on this competition, as well as, just your time. Kind of two quick questions, so…
+
+240
+00:29:43.010 --> 00:29:46.689
+Israel Ogwu: I guess you guys have been working in, you know,
+
+241
+00:29:47.550 --> 00:30:01.239
+Israel Ogwu: you just told us, you know, you've been working in this space for a long time, but I guess my understanding is that this product or this platform that we're going to build will… or some version of it, will essentially help a small business, you know, down the line.
+
+242
+00:30:01.580 --> 00:30:04.839
+Israel Ogwu: And I guess, so, 6 now… 6 months from now.
+
+243
+00:30:04.980 --> 00:30:14.869
+Israel Ogwu: What would you guys say, 6 months, you know, after a business has used this platform, what would have to be true, you know, for you guys to have calling… to call it a success?
+
+244
+00:30:15.030 --> 00:30:19.199
+Israel Ogwu: And I kind of wanted just to get your… Insight on that.
+
+245
+00:30:20.320 --> 00:30:31.579
+Balaji Padmanabhan: So, I think this is an excellent question, right? So, we're doing this to reduce… like, today, what we see is that there is some friction.
+
+246
+00:30:31.750 --> 00:30:38.840
+Balaji Padmanabhan: In the marketplace, when we say friction, it means something that's preventing small business owners from
+
+247
+00:30:39.050 --> 00:30:52.650
+Balaji Padmanabhan: adopting AI tools to make their own lives very efficient. There are still people running around fixing ACs, their phone is ringing from their pockets, they're not able to answer that call when they're fixing the AC and they lose a customer.
+
+248
+00:30:52.980 --> 00:31:03.889
+Balaji Padmanabhan: Right? This is still happening right now. This is what we mean by friction. Today, we have solutions that can solve that problem, so that that person who was doing the fixing did not lose a customer.
+
+249
+00:31:03.990 --> 00:31:21.699
+Balaji Padmanabhan: why is that person not doing that, right? There's some friction that is preventing that person from finding it. So, through this platform, we want to reduce that friction. We want to make it easier for small businesses to find these AI tools, right? So, success for us would mean, eventually.
+
+250
+00:31:21.700 --> 00:31:32.419
+Balaji Padmanabhan: that once we build this platform, by working with the State of Maryland Department of Labor and other agencies, if we can distribute this platform to all the small businesses that they serve.
+
+251
+00:31:32.620 --> 00:31:39.299
+Balaji Padmanabhan: And those small businesses are able to go to the platform and find solutions that are useful for them.
+
+252
+00:31:39.770 --> 00:31:41.949
+Balaji Padmanabhan: That would be success.
+
+253
+00:31:42.090 --> 00:31:55.779
+Balaji Padmanabhan: The one thing, you know, we sort of mentioned, I think, somewhere here, is that, remember, like, let's say you find all the AI tools, right? The one thing that I would want to also have all of you think about is,
+
+254
+00:31:56.750 --> 00:32:13.459
+Balaji Padmanabhan: if you, say, use Google search, or use even Claude, and say, find me all the AI tools that can do X for a hairdresser, it comes up with a list of 50, because it's, you know, it uses a search. It's possible that some of these things are built by people, and we have no idea who built them.
+
+255
+00:32:13.900 --> 00:32:14.520
+Israel Ogwu: Hmm.
+
+256
+00:32:14.960 --> 00:32:18.329
+Balaji Padmanabhan: How would we want to showcase such a tool on a platform?
+
+257
+00:32:18.890 --> 00:32:19.730
+Israel Ogwu: I see.
+
+258
+00:32:19.730 --> 00:32:22.610
+Balaji Padmanabhan: Do we want to showcase such a tool on the platform?
+
+259
+00:32:23.060 --> 00:32:28.350
+Balaji Padmanabhan: Or would you want to design some things that can highlight to the user?
+
+260
+00:32:28.690 --> 00:32:33.500
+Balaji Padmanabhan: That this could be a solution, but we have no idea who the people who built this are.
+
+261
+00:32:34.300 --> 00:32:35.820
+Balaji Padmanabhan: Do we want to do that?
+
+262
+00:32:36.100 --> 00:32:42.359
+Balaji Padmanabhan: Or not, right? I mean, so safety is obviously important, because the small businesses are not tech-savvy.
+
+263
+00:32:42.590 --> 00:32:51.179
+Balaji Padmanabhan: If they're adopting something, and if that tool that they're adopting is being run by a fly-by-night operations, and name your own favorite country you don't like.
+
+264
+00:32:51.740 --> 00:32:54.039
+Balaji Padmanabhan: Then what happens to that small business owner?
+
+265
+00:32:54.860 --> 00:33:12.170
+Balaji Padmanabhan: what happens to all their private information? What happens to all these things? So, this is an important piece, right? So, it's not just, hey, you know, build something, but we have to keep in mind that the user is depending on the platform to surface tools that are, in some sense, validated.
+
+266
+00:33:12.600 --> 00:33:16.350
+Balaji Padmanabhan: Right? How would you design that into your system?
+
+267
+00:33:16.350 --> 00:33:16.690
+Israel Ogwu: Okay.
+
+268
+00:33:17.100 --> 00:33:22.949
+Balaji Padmanabhan: And part of, you know, down the road, having the perspective of helping small business and use.
+
+269
+00:33:23.080 --> 00:33:33.170
+Balaji Padmanabhan: As we are hoping that, in addition to just surfacing tools, we can also connect them to individuals, meaning companies that can
+
+270
+00:33:33.290 --> 00:33:35.380
+Balaji Padmanabhan: Come in and make it happen for them.
+
+271
+00:33:35.510 --> 00:33:45.150
+Balaji Padmanabhan: Right? It's possible that a small business owner says, okay, I found these great tools, I love it, I want to use it, but I would rather pay Israel to come and do it for me.
+
+272
+00:33:45.560 --> 00:33:49.070
+Balaji Padmanabhan: So, how can the platform surface that, look, I have
+
+273
+00:33:49.100 --> 00:33:52.200
+Balaji Padmanabhan: a wonderful student called Israel, who is also
+
+274
+00:33:52.220 --> 00:34:10.469
+Balaji Padmanabhan: you know, a real person, right? And someone that we're all very proud of, and not a scammer sitting in, again, name your favorite country you don't like, right? So, the reason I bring it up is that the safety, the security, and the ease of experience of how a platform like this is what will determine success or failure.
+
+275
+00:34:10.560 --> 00:34:13.730
+Balaji Padmanabhan: And that's what we are hoping to build out over 6 months.
+
+276
+00:34:13.730 --> 00:34:14.729
+Israel Ogwu: Over 6 months, I see.
+
+277
+00:34:14.739 --> 00:34:16.229
+Balaji Padmanabhan: Yeah, like, you know… Actually…
+
+278
+00:34:16.559 --> 00:34:19.449
+Israel Ogwu: Sorry, a quick follow-up question with that.
+
+279
+00:34:19.759 --> 00:34:33.509
+Israel Ogwu: So, in my head, I'm kind of picturing just one kind of, like, general group of, you know, users in terms of AI, like, experience. Can we also, and would you suggest.
+
+280
+00:34:34.399 --> 00:34:35.369
+Israel Ogwu: us…
+
+281
+00:34:35.599 --> 00:34:48.559
+Israel Ogwu: I guess, kind of accounting for users who have… or small businesses that have tried AI in the past and have, like, put it down, because I'm assuming… I'm not sure, maybe if you've worked, you know, have heard of small businesses that, you know, find a tool.
+
+282
+00:34:48.829 --> 00:35:08.709
+Israel Ogwu: And then they end up giving it up, you know? And so, I'm wondering if there's also kind of a pathway there where it's like, there are small businesses that have thought about using AI, but ended up dropping it. Should we allocate our time this weekend as well for, thinking about them, or just, you know, small businesses that haven't, you know, touched it yet?
+
+283
+00:35:11.940 --> 00:35:19.819
+Balaji Padmanabhan: Now, I don't know, like, the prototype we are looking for here, I don't know how it will even distinguish between those two.
+
+284
+00:35:20.120 --> 00:35:21.280
+Israel Ogwu: The fiance, yeah.
+
+285
+00:35:21.280 --> 00:35:28.730
+Balaji Padmanabhan: Because the way we're looking at it is that, look, you're a small business, you've just finished your end of the day, you've come home, you log into this place.
+
+286
+00:35:28.900 --> 00:35:32.810
+Balaji Padmanabhan: And you're using it, right? So I'm not sure how that distinguishes between the two groups.
+
+287
+00:35:33.740 --> 00:35:47.000
+Israel Ogwu: Yeah, I was thinking more so, like you said, in just a user experience, right? Because, you know, user experience for someone who's technical, or who is partially technical would be a little bit different than someone who, isn't, but…
+
+288
+00:35:47.500 --> 00:35:50.369
+Israel Ogwu: I think I understand what you're saying.
+
+289
+00:35:50.370 --> 00:35:59.030
+Balaji Padmanabhan: Yeah, yeah, but we're open to… we're open to clever ideas here. The one thing that we will mention, you know, before you guys all leave, is that,
+
+290
+00:35:59.140 --> 00:36:13.119
+Balaji Padmanabhan: And this is probably common in a lot of hackathons, but I think we do, like, in the spirit of full transparency, we want to call it out. If you remember, or if you saw in the guidelines, there's a note on intellectual property.
+
+291
+00:36:13.120 --> 00:36:28.739
+Balaji Padmanabhan: IP, essentially that by participating in this, if you participate in this, then, whatever you submit is potentially IP for university and not owned by you. And the reason.
+
+292
+00:36:28.740 --> 00:36:40.340
+Balaji Padmanabhan: yes, we have this in place, is that we're using the Hackathon to have people build a prototype of things that we have envisioned, right? And so.
+
+293
+00:36:40.410 --> 00:36:55.600
+Balaji Padmanabhan: we are open to hiring people to help build the platform out, but it's possible that a year from now, University of Maryland may commercialize this, right, as an independent platform that can help small businesses. The probability of that is not high.
+
+294
+00:36:55.630 --> 00:37:09.849
+Balaji Padmanabhan: Right? It is very low that we'll do that, right? We may just, you know, keep it as a website which is open for use, but in the small chance that it is commercialized, we want to make it clear that the IP for everything that we are talking about here belongs to the
+
+295
+00:37:09.860 --> 00:37:15.680
+Balaji Padmanabhan: university and the PIs, which is Tej and I, and not the students directly.
+
+296
+00:37:15.680 --> 00:37:38.129
+Balaji Padmanabhan: Right? This is something that we have to clarify, like, because we don't want somebody to come later and say, hey, that was my idea. That's why we made it explicit. We don't want to bury it as a fine print. We are very explicit about it, and say, look, guys, if you don't like it, then don't participate. But these are the rules that we are… that the university wanted us to put, and so we are putting, and we also want to use this call to
+
+297
+00:37:38.320 --> 00:37:42.189
+Balaji Padmanabhan: Call out that, so that it's not buried as a footnote.
+
+298
+00:37:42.350 --> 00:37:58.609
+Balaji Padmanabhan: Right? But in the upside, like, potentially low probability, right? Talking about low probability events, you know, we do want to hire from this hackathon the people who are interested in making this platform happen over the next 6 months, so that we continue to work on it together. We do have budget.
+
+299
+00:37:58.610 --> 00:38:04.389
+Balaji Padmanabhan: to… for cloud resources, APIs, etc, to make it real in the next 6 months.
+
+300
+00:38:04.520 --> 00:38:11.320
+Balaji Padmanabhan: And after that, right, if we are launching it, et cetera, and there's a commercial entity, and so on.
+
+301
+00:38:11.510 --> 00:38:21.560
+Balaji Padmanabhan: Tej… you know, I think it's more than happy to hire some of the people who continue to work on the projects if there is an opportunity to do that.
+
+302
+00:38:21.680 --> 00:38:44.630
+Balaji Padmanabhan: Right? That's a low probability situation, but again, something that we call out, like, because Israel, you said, what is success? So success could be just us getting a platform that small businesses are using. Another version of success could be, in addition to that, it becomes, like, a commercial entity that one day IPOs at a trillion dollar valuation, and then, you know it's embedded and is so happy.
+
+303
+00:38:44.990 --> 00:38:45.420
+Israel Ogwu: Okay.
+
+304
+00:38:45.870 --> 00:38:49.970
+Tej Anand: And another success, another success in Balaja, another success…
+
+305
+00:38:49.970 --> 00:38:50.990
+Israel Ogwu: I need to get some stuff.
+
+306
+00:38:50.990 --> 00:38:51.550
+Tej Anand: D.
+
+307
+00:38:51.670 --> 00:39:00.869
+Tej Anand: That we have a small business development arm in Maryland that helps… in our school that supports small businesses, and they might take this on.
+
+308
+00:39:01.150 --> 00:39:07.639
+Tej Anand: And start consulting with small businesses, and then they might hire our students as employees for them.
+
+309
+00:39:07.860 --> 00:39:13.020
+Tej Anand: So, you know, so they're like pathways to where… We, you know.
+
+310
+00:39:13.340 --> 00:39:19.080
+Tej Anand: Our goal is to make a difference and help small businesses, like, you know, really get going.
+
+311
+00:39:19.080 --> 00:39:19.630
+Israel Ogwu: Yeah.
+
+312
+00:39:19.630 --> 00:39:21.970
+Tej Anand: We're trying a whole bunch of things, you know? Let's see what
+
+313
+00:39:22.650 --> 00:39:25.759
+Tej Anand: We think everything is low probability, but you know, who knows?
+
+314
+00:39:25.760 --> 00:39:32.560
+Balaji Padmanabhan: The one thing that I'll, you know, maybe add to this discussion is think about
+
+315
+00:39:33.690 --> 00:39:39.819
+Balaji Padmanabhan: Like, you know, we didn't mention it explicitly, but think about You know, what would prevent
+
+316
+00:39:39.960 --> 00:39:43.480
+Balaji Padmanabhan: They can open AI or Anthropic from doing the same thing.
+
+317
+00:39:44.150 --> 00:39:45.140
+Balaji Padmanabhan: Overnight.
+
+318
+00:39:45.490 --> 00:39:52.879
+Balaji Padmanabhan: Right? What is it about what we're doing here that makes it hard for OpenAI or Anthropic overnight to say, oh, we've solved that problem?
+
+319
+00:39:53.450 --> 00:39:54.150
+Balaji Padmanabhan: Right?
+
+320
+00:39:54.380 --> 00:40:01.780
+Balaji Padmanabhan: Just think about it. I don't want to answer it. We have our perspectives on, like, what we are trying to do here and how it could be different.
+
+321
+00:40:02.080 --> 00:40:04.439
+Balaji Padmanabhan: But we want you all to also think about that.
+
+322
+00:40:08.540 --> 00:40:10.120
+Balaji Padmanabhan: But any… anything else?
+
+323
+00:40:10.120 --> 00:40:12.909
+Tej Anand: These were great questions, we got Balaji, didn't we?
+
+324
+00:40:13.910 --> 00:40:15.500
+Balaji Padmanabhan: Yes.
+
+325
+00:40:16.200 --> 00:40:17.390
+Balaji Padmanabhan: Absolutely.
+
+326
+00:40:19.380 --> 00:40:21.400
+Tej Anand: Does anyone go sign up?
+
+327
+00:40:21.400 --> 00:40:25.339
+Balaji Padmanabhan: What was that? I have a couple of questions about sign-up that I… that I was saying.
+
+328
+00:40:25.590 --> 00:40:26.839
+Balaji Padmanabhan: or after the…
+
+329
+00:40:28.510 --> 00:40:34.210
+Tej Anand: I don't know if, Balaji, we can answer any questions about Sina.
+
+330
+00:40:34.490 --> 00:40:35.110
+Balaji Padmanabhan: Yeah.
+
+331
+00:40:35.220 --> 00:40:42.030
+Tej Anand: David, go ahead and ask it. We, you know, we, we… Yeah, go ahead, David.
+
+332
+00:40:42.830 --> 00:40:56.069
+David LaPierre: Yeah, so I actually only found out about this yesterday, a couple hours after the stated sign-up deadline. I sent an email about it, but I figured I'd bring it up here just in case. So I submitted my information,
+
+333
+00:40:56.140 --> 00:41:03.600
+David LaPierre: just me at the moment. I was wondering if it would be possible to do it as a solo team, but if not, I do have a classmate that I think might be interested.
+
+334
+00:41:04.680 --> 00:41:10.210
+Balaji Padmanabhan: Yeah, we have, I think Tej and I can, like, we've gotten a few
+
+335
+00:41:10.720 --> 00:41:17.700
+Balaji Padmanabhan: Emails that we'll, like, have you sent an email to, the organizers?
+
+336
+00:41:17.880 --> 00:41:18.529
+Balaji Padmanabhan: About the…
+
+337
+00:41:18.530 --> 00:41:22.670
+David LaPierre: I can't remember the email address off the top of my head, but it was the one listed in the flyer.
+
+338
+00:41:22.920 --> 00:41:23.420
+Tej Anand: Okay.
+
+339
+00:41:23.860 --> 00:41:25.209
+Balaji Padmanabhan: Okay, yeah, so…
+
+340
+00:41:25.210 --> 00:41:25.690
+Tej Anand: David.
+
+341
+00:41:25.690 --> 00:41:26.380
+Balaji Padmanabhan: onto that.
+
+342
+00:41:26.380 --> 00:41:33.359
+Tej Anand: We have others who are requesting to sign up as well and be joining… joining a team, so we will… we will…
+
+343
+00:41:33.700 --> 00:41:39.520
+Tej Anand: We will send you their information, you can… so, we will make that happen, right? We… we…
+
+344
+00:41:39.520 --> 00:41:39.890
+Balaji Padmanabhan: Yep.
+
+345
+00:41:39.890 --> 00:41:41.989
+Tej Anand: We want to encourage more people to participate.
+
+346
+00:41:41.990 --> 00:41:47.139
+Balaji Padmanabhan: We just had a very handful of people who had other problems, but we'll do our best to…
+
+347
+00:41:47.560 --> 00:41:48.210
+Tej Anand: Get you in.
+
+348
+00:41:48.210 --> 00:41:48.889
+Balaji Padmanabhan: get to it.
+
+349
+00:41:49.790 --> 00:41:55.020
+David LaPierre: Great. And are solo teams acceptable, or is the minimum a two?
+
+350
+00:41:55.310 --> 00:41:58.529
+Balaji Padmanabhan: Minimum 2, yeah, so we said 2 to 3.
+
+351
+00:41:58.840 --> 00:42:04.180
+Tej Anand: It's a business school, you know, so we… we like people working together.
+
+352
+00:42:04.830 --> 00:42:09.200
+David LaPierre: Okay, I'll get in touch with that classmate, and I'll send another email with this information, too.
+
+353
+00:42:09.480 --> 00:42:10.050
+Tej Anand: Hmm.
+
+354
+00:42:12.210 --> 00:42:13.020
+Tej Anand: Okay.
+
+355
+00:42:14.020 --> 00:42:17.130
+Balaji Padmanabhan: Now, we didn't…
+
+356
+00:42:17.260 --> 00:42:23.629
+Balaji Padmanabhan: You know, we didn't get a question about this, but we'll, sort of share this with you.
+
+357
+00:42:23.960 --> 00:42:33.369
+Balaji Padmanabhan: Our plan is to get an open router API key for $25 for each team.
+
+358
+00:42:33.640 --> 00:42:36.589
+Balaji Padmanabhan: And just make it available. It doesn't mean you have to use it.
+
+359
+00:42:37.100 --> 00:42:56.430
+Balaji Padmanabhan: But if anything that you're doing requires, you know, API key access to any of the AI models, Open Router is nice, because through Open Router, you can actually use not one AI model, but you can use any AI model that they make accessible.
+
+360
+00:42:56.770 --> 00:43:03.880
+Balaji Padmanabhan: I'm hoping that It… if it… if it is useful, then…
+
+361
+00:43:04.190 --> 00:43:08.690
+Balaji Padmanabhan: Go ahead, use it. If it's a distraction, Don't use it.
+
+362
+00:43:08.960 --> 00:43:10.040
+Balaji Padmanabhan: Make sense?
+
+363
+00:43:10.750 --> 00:43:14.400
+Balaji Padmanabhan: And we'll distribute that by end of day tomorrow.
+
+364
+00:43:17.190 --> 00:43:22.310
+Balaji Padmanabhan: Right? It's not a big amount, it's like $25, but $25 will hopefully be able to
+
+365
+00:43:22.610 --> 00:43:27.880
+Balaji Padmanabhan: get a whole bunch of API calls processed in case you'll need it for this.
+
+366
+00:43:30.760 --> 00:43:33.970
+Tej Anand: Thank you, Balaji, for doing this. Balaji's doing this by himself.
+
+367
+00:43:34.200 --> 00:43:43.870
+Tej Anand: He's used Cloud Code to generate his Python script, to get all these keys going, and then Rongrong will work with you to get them distributed to all the teams.
+
+368
+00:43:44.530 --> 00:43:47.009
+Rongrong Zhang: Yes, works. Thanks, Professor.
+
+369
+00:43:47.010 --> 00:43:50.920
+Tej Anand: See, that's how you know Balaji's younger than me, because he actually can still write code.
+
+370
+00:43:51.540 --> 00:44:01.919
+Balaji Padmanabhan: I can use Claude to write code for me, right? That's what we're doing. But, but we'll, I think, email the key, one key to each team lead, so that they can,
+
+371
+00:44:02.140 --> 00:44:02.660
+Tej Anand: Yeah.
+
+372
+00:44:02.820 --> 00:44:04.080
+Balaji Padmanabhan: Use it if needed.
+
+373
+00:44:06.860 --> 00:44:16.009
+Tej Anand: I'm very happy to see some of my current students, I'm even more happy to see some of my former students, so go knock it out of the ballpark, okay?
+
+374
+00:44:16.610 --> 00:44:20.650
+Balaji Padmanabhan: And we still have 30, teams here,
+
+375
+00:44:21.140 --> 00:44:23.430
+Balaji Padmanabhan: Since we have a few minutes.
+
+376
+00:44:23.430 --> 00:44:25.150
+Tej Anand: Yeah, yeah, we can stay?
+
+377
+00:44:25.150 --> 00:44:31.310
+Balaji Padmanabhan: Just mention which school you're in, if you don't mind on the chat.
+
+378
+00:44:31.600 --> 00:44:32.650
+Balaji Padmanabhan: I just…
+
+379
+00:44:32.650 --> 00:44:38.839
+Tej Anand: like, your school, maybe your program, like, what program you're working on. Yeah. That'd be cool, yeah.
+
+380
+00:44:38.840 --> 00:44:46.690
+Balaji Padmanabhan: That'll be cool, like, because we have a nice mix of people and teams, and we never asked for that information during sign-up.
+
+381
+00:44:46.690 --> 00:44:47.410
+Tej Anand: Yeah.
+
+382
+00:44:47.410 --> 00:44:51.889
+Balaji Padmanabhan: But, it'd be great to see the range of…
+
+383
+00:44:52.690 --> 00:44:53.310
+Tej Anand: Yeah.
+
+384
+00:44:56.230 --> 00:44:57.990
+Balaji Padmanabhan: Good. I think we…
+
+385
+00:45:02.210 --> 00:45:04.480
+Balaji Padmanabhan: All right, any other, as people are typing.
+
+386
+00:45:04.480 --> 00:45:06.230
+Tej Anand: We've got a good, diverse group,
+
+387
+00:45:06.230 --> 00:45:07.180
+Balaji Padmanabhan: Very nice group.
+
+388
+00:45:07.250 --> 00:45:08.160
+Tej Anand: Very nice, very nice.
+
+389
+00:45:08.160 --> 00:45:11.439
+Balaji Padmanabhan: As that's being typed in, anything we can help you
+
+390
+00:45:12.220 --> 00:45:17.940
+Balaji Padmanabhan: Answer, or anything that we can help make this a good experience for you all.
+
+391
+00:45:18.470 --> 00:45:20.609
+Balaji Padmanabhan: Like I said, you know.
+
+392
+00:45:21.060 --> 00:45:24.369
+Balaji Padmanabhan: We have a lot of teams, we're gonna pick top 9, so…
+
+393
+00:45:24.580 --> 00:45:31.450
+Balaji Padmanabhan: Not every team is going to pick… get picked, unfortunately. That's all… that's the case with all of these events, right, as you all know.
+
+394
+00:45:31.700 --> 00:45:42.719
+Balaji Padmanabhan: But we want to make sure that teams go through and they accomplish something and feel that you learned something, right, through this process. So, to that extent, if there's any way we can help you
+
+395
+00:45:43.310 --> 00:45:44.330
+Balaji Padmanabhan: Let us know.
+
+396
+00:45:47.180 --> 00:46:05.860
+Balaji Padmanabhan: we've participated in things ourselves, you know, and have not been picked in the finalists, so we know how disappointing it is that in our, you know, we are professors, we want to give everyone an award all the time who put in work, but reality is that by signing up, you know that you're going to take time to do stuff, and
+
+397
+00:46:05.910 --> 00:46:09.969
+Balaji Padmanabhan: there will be disappointment, so I'm apologizing in advance to the team.
+
+398
+00:46:09.970 --> 00:46:15.229
+Tej Anand: We'll definitely give you feedback, and to all the teams who sign up.
+
+399
+00:46:15.810 --> 00:46:20.370
+Tej Anand: If Balaji and I can help in anything, we will help.
+
+400
+00:46:21.790 --> 00:46:32.049
+Tej Anand: So I tell this to all my students, so I'll say this to this group. I tell them that when you're my student once, you're my student for life, okay? Like, like, light meaning my life.
+
+401
+00:46:32.360 --> 00:46:37.279
+Tej Anand: So if you join up for this hackathon, you're kind of my student for life.
+
+402
+00:46:37.690 --> 00:46:42.730
+Tej Anand: As long as I'm alive, you know, so… and we… we make ourselves available to you.
+
+403
+00:46:45.070 --> 00:46:45.710
+Balaji Padmanabhan: Yeah.
+
+404
+00:46:47.800 --> 00:46:58.089
+Balaji Padmanabhan: Good. In that, thank you all for the time. I know you were all busy, and it's almost time to get something to eat, right? So, thank you all. Okay.
+
+405
+00:46:58.450 --> 00:46:59.570
+Balaji Padmanabhan: Good night.
+
+406
+00:46:59.570 --> 00:47:01.810
+Tej Anand: Good night, take care, everyone. Good luck!
+
+407
+00:47:01.990 --> 00:47:02.720
+Balaji Padmanabhan: Yes.
+
+408
+00:47:02.720 --> 00:47:03.380
+Tej Anand: Buh-bye.
+
+409
+00:47:06.420 --> 00:47:07.879
+Israel Ogwu: Thank you guys, have a great one.
+

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "under_50",
+    "label": "Under $50 a month",
+    "max_usd": 50,
+    "icon": "💵"
+  },
+  {
+    "id": "50_150",
+    "label": "$50–$150 a month",
+    "max_usd": 150,
+    "icon": "💵"
+  },
+  {
+    "id": "150_500",
+    "label": "$150–$500 a month",
+    "max_usd": 500,
+    "icon": "💰"
+  },
+  {
+    "id": "500_plus",
+    "label": "$500+ a month",
+    "max_usd": null,
+    "icon": "💰"
+  },
+  {
+    "id": "not_sure",
+    "label": "Not sure",
+    "max_usd": null,
+    "icon": "🤔"
+  }
+]

@@ -1,0 +1,103 @@
+Shop Made In MD
+
+Retail café location we have other location in DC Virginia. Can you walk me through a typical day for you?
+
+
+
+Make sure everything is in stock 
+
+Make sure everything is clean
+
+
+
+
+
+The Cafe is the most time consuming 
+
+Food prep
+
+Cereal prep
+
+Food ordering
+
+
+
+Retail is @easier” people come add their inventory and they put it on the floor
+
+
+
+Reach out to vendors
+
+Come pick up items we no longer 
+
+Facilities if things are p
+
+
+
+Square is the POS. Take orders,
+
+Compare sales, gauge how the future would look like
+
+
+
+Square provides its own team app.
+
+Slack is used for external communication
+
+Phone number
+
+
+
+Using Claude
+
+Feature forecast and how to manange sales
+
+
+
+Trusting AI tools:
+
+Quick and easy is a like
+
+It cannot predict on unforeseen instances 
+
+
+
+External setup
+
+
+RJ Bentleys
+
+   Tell me about your business. What do you do and how many people work here?
+   Walk me through a typical day or week for you. Open at 12. Bar open 4-6 open. Till 2am
+   Walk me through how you do the main work your customers pay you for. Which part takes the most time or causes the most headaches? No hand held POS. No 
+   Outside of [core work], what else fills your week? 2 orders and 2 delivery’s a eeek for alcohol. 1 for food delivery Thursday
+alcohol comes in Tuesday’s and Friday
+   What software or apps do you use to run the business?
+Square POS system
+   Tell me about the last time you started using a new app or tool. How did you hear about it, and how did you decide it was worth paying for?
+   Have you tried any Al tools for the business? What for? How did it go?
+   What would make you trust an Al tool? What worries you about it? Use AI tools for marketing and AI general. Research deals from others
+   When you've set up new software before, who did it, and how did that go? If someone offered to set up an Al tool for you, what would that be worth to you?
+POS innovations setup the 
+Services need to open at all hours. Have a company service. Interconnectivity
+
+Taqueria Habaneros
+
+   Tell me about your business. What do you do and how many people work here?
+Family oriented community kinda family. Passionate about the business
+   Walk me through a typical day or week for you.
+Prep list made night before. Have it all ready and measure out ingredients. Get seasonal vegetable and fruits
+   Walk me through how you do the main work your customers pay you for. Which part takes the most time or causes the most headaches?
+Patience with Customers. Dealing with drunk people at 8-9pm.
+   Outside of [core work], what else fills your week?
+Learn new recipes, improve recipe. Make salsa. Mixology
+   What software or apps do you use to run the business?
+Toast. Does online orders and POS
+   Tell me about the last time you started using a new app or tool. How did you hear about it, and how did you decide it was worth paying for?
+Otter was better than others
+   Have you tried any Al tools for the business? What for? How did it go?
+   What would make you trust an Al tool? What worries you about it?
+Prefers authenticity and creativity so no AI that’s take that away
+   When you've set up new software before, who did it, and how did that go? If someone offered to set up an Al tool for you, what would that be worth to you?
+Toast was self and otter and external
+Might want to install yourself so easy to input

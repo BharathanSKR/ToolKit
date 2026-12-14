@@ -1,0 +1,213 @@
+[
+  {
+    "id": "missed_calls",
+    "label": "I miss calls while I'm working",
+    "keywords": [
+      "call",
+      "calls",
+      "phone",
+      "voicemail",
+      "ring",
+      "answer",
+      "missed"
+    ],
+    "icon": "📞"
+  },
+  {
+    "id": "scheduling_booking",
+    "label": "Booking appointments takes too long",
+    "keywords": [
+      "book",
+      "booking",
+      "appointment",
+      "schedule",
+      "calendar",
+      "reservation",
+      "no-show"
+    ],
+    "icon": "📅"
+  },
+  {
+    "id": "reviews_reputation",
+    "label": "I need more (or better) online reviews",
+    "keywords": [
+      "review",
+      "reviews",
+      "yelp",
+      "google rating",
+      "stars",
+      "reputation"
+    ],
+    "icon": "⭐"
+  },
+  {
+    "id": "social_media",
+    "label": "I don't have time to post on social media",
+    "keywords": [
+      "social",
+      "post",
+      "posts",
+      "instagram",
+      "facebook",
+      "tiktok",
+      "marketing",
+      "promote",
+      "deals",
+      "promo",
+      "promos",
+      "specials",
+      "advertise",
+      "advertising"
+    ],
+    "icon": "📱"
+  },
+  {
+    "id": "email_text_marketing",
+    "label": "I want to bring customers back",
+    "keywords": [
+      "email",
+      "text",
+      "newsletter",
+      "repeat",
+      "loyalty",
+      "come back",
+      "promotion",
+      "coupon",
+      "regulars",
+      "bring back",
+      "repeat customers"
+    ],
+    "icon": "💌"
+  },
+  {
+    "id": "bookkeeping_invoicing",
+    "label": "Invoices and bookkeeping eat my evenings",
+    "keywords": [
+      "invoice",
+      "invoices",
+      "bookkeeping",
+      "books",
+      "accounting",
+      "receipts",
+      "taxes",
+      "payroll",
+      "bills"
+    ],
+    "icon": "🧾"
+  },
+  {
+    "id": "quotes_estimates",
+    "label": "Writing quotes and estimates is slow",
+    "keywords": [
+      "quote",
+      "quotes",
+      "estimate",
+      "estimates",
+      "bid",
+      "proposal",
+      "pricing a job"
+    ],
+    "icon": "📝"
+  },
+  {
+    "id": "customer_questions",
+    "label": "I answer the same questions over and over",
+    "keywords": [
+      "questions",
+      "same question",
+      "hours",
+      "faq",
+      "messages",
+      "chat",
+      "dms",
+      "inbox"
+    ],
+    "icon": "💬"
+  },
+  {
+    "id": "inventory_ordering",
+    "label": "I run out of stock or over-order",
+    "keywords": [
+      "stock",
+      "inventory",
+      "order",
+      "ordering",
+      "supplies",
+      "vendor",
+      "waste",
+      "run out",
+      "forecast",
+      "restock",
+      "restocking",
+      "running out",
+      "run out of",
+      "orders"
+    ],
+    "icon": "📦"
+  },
+  {
+    "id": "staff_scheduling",
+    "label": "Making the staff schedule is a headache",
+    "keywords": [
+      "staff",
+      "shift",
+      "shifts",
+      "employees",
+      "roster",
+      "timesheet",
+      "crew"
+    ],
+    "icon": "👥"
+  },
+  {
+    "id": "sales_insights",
+    "label": "I don't know which items make me money",
+    "keywords": [
+      "sales",
+      "best seller",
+      "best-selling",
+      "profit",
+      "margin",
+      "report",
+      "numbers",
+      "forecast",
+      "trends",
+      "busy times",
+      "slow",
+      "sells",
+      "selling",
+      "what sells",
+      "sales numbers",
+      "money maker",
+      "make money",
+      "losing money",
+      "lose money",
+      "lost money",
+      "not making money",
+      "making money",
+      "profitable",
+      "not profitable",
+      "make a profit",
+      "making a profit",
+      "turn a profit",
+      "break even"
+    ],
+    "icon": "📈"
+  },
+  {
+    "id": "website",
+    "label": "I don't have a good website (or any)",
+    "keywords": [
+      "website",
+      "web site",
+      "site",
+      "online",
+      "google search",
+      "found online",
+      "web page",
+      "domain",
+      "online ordering"
+    ],
+    "icon": "🌐"
+  }
+]

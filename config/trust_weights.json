@@ -1,0 +1,11 @@
+{
+  "vendor": 25,
+  "privacy": 25,
+  "pricing": 15,
+  "support": 10,
+  "reviews": 15,
+  "works_with": 10,
+  "unverified_vendor_threshold": 50,
+  "marketplace_listing_vendor_bonus": 20,
+  "reviews_full_credit_at": 150
+}

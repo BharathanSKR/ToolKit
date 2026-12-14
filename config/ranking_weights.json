@@ -1,0 +1,48 @@
+{
+  "weights": {
+    "works_with": 25,
+    "trust": 25,
+    "fit": 15,
+    "cost": 15,
+    "ease": 10,
+    "low_risk": 10,
+    "outcomes": 0
+  },
+  "fit": { "exact": 100, "closest": 80, "all": 60 },
+  "compat": {
+    "direct": 100,
+    "hub": 80,
+    "connector": 50,
+    "developer": 25,
+    "none": 0,
+    "nothing_to_connect": 60
+  },
+  "cost": {
+    "unknown_price": 40,
+    "setup_cost_months": 12,
+    "zero_at_times_budget": 2
+  },
+  "ease_by_setup": {
+    "self": { "easy": 100, "medium": 60, "needs_help": 30 },
+    "team": { "easy": 100, "medium": 75, "needs_help": 45 },
+    "help": { "easy": 100, "medium": 85, "needs_help": 70 }
+  },
+  "low_risk": {
+    "free_plan": 100,
+    "trial_and_cancel_anytime": 100,
+    "trial": 85,
+    "cancel_anytime": 80,
+    "unknown": 50,
+    "long_contract": 20
+  },
+  "results_per_problem": 3,
+  "lowest_cost_within_points": 20,
+  "stack": {
+    "candidates_per_problem": 5,
+    "max_combinations": 5000,
+    "extra_tool_penalty": 6,
+    "no_connection_penalty": 8,
+    "developer_only_penalty": 4,
+    "over_budget_penalty_per_10_percent": 4
+  }
+}

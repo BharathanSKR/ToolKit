@@ -1,0 +1,6 @@
+[
+  { "id": "standalone", "label": "Its own app" },
+  { "id": "marketplace_addon", "label": "Add-on" },
+  { "id": "built_in_feature", "label": "Built in" },
+  { "id": "general_assistant", "label": "General AI assistant" }
+]

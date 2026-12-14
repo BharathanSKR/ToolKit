@@ -1,0 +1,7 @@
+{
+  "_about": "Own-words matching: when an owner's problem fits none of our categories, compare their words with every tool's description (embeddings) and suggest close ones. cutoff = minimum cosine similarity; set from scripts/calibrate-matching.ts.",
+  "embedding_model": "openai/text-embedding-3-small",
+  "cutoff": 0.33,
+  "max_candidates": 4,
+  "max_shown": 2
+}

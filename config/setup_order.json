@@ -1,0 +1,32 @@
+[
+  {
+    "tier": 1,
+    "label": "Foundations",
+    "categories": [
+      "scheduling_booking",
+      "bookkeeping_invoicing",
+      "inventory_ordering",
+      "staff_scheduling"
+    ]
+  },
+  {
+    "tier": 2,
+    "label": "Customer contact",
+    "categories": [
+      "missed_calls",
+      "customer_questions",
+      "quotes_estimates"
+    ]
+  },
+  {
+    "tier": 3,
+    "label": "Growth",
+    "categories": [
+      "reviews_reputation",
+      "social_media",
+      "email_text_marketing",
+      "sales_insights",
+      "website"
+    ]
+  }
+]

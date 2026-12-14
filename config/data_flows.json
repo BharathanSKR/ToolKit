@@ -1,0 +1,17 @@
+{
+  "_about": "Which problems need to share information. Only these pairs of tools are checked for 'can they connect' in a stack. 'from' feeds 'to'; text is shown to the owner. Edit freely: data, not code.",
+  "flows": [
+    { "from": "missed_calls", "to": "scheduling_booking", "text": "your answering service puts jobs on your schedule" },
+    { "from": "customer_questions", "to": "scheduling_booking", "text": "questions turn into bookings" },
+    { "from": "scheduling_booking", "to": "bookkeeping_invoicing", "text": "finished jobs become invoices" },
+    { "from": "quotes_estimates", "to": "bookkeeping_invoicing", "text": "accepted quotes become invoices" },
+    { "from": "quotes_estimates", "to": "scheduling_booking", "text": "accepted quotes become scheduled jobs" },
+    { "from": "missed_calls", "to": "quotes_estimates", "text": "new callers turn into quotes" },
+    { "from": "bookkeeping_invoicing", "to": "reviews_reputation", "text": "paid customers get asked for a review" },
+    { "from": "scheduling_booking", "to": "reviews_reputation", "text": "finished appointments get a review request" },
+    { "from": "scheduling_booking", "to": "email_text_marketing", "text": "past customers get reminders and offers" },
+    { "from": "sales_insights", "to": "inventory_ordering", "text": "what sells decides what you order" },
+    { "from": "inventory_ordering", "to": "sales_insights", "text": "stock levels show up in your sales picture" },
+    { "from": "scheduling_booking", "to": "staff_scheduling", "text": "bookings decide who needs to work" }
+  ]
+}
